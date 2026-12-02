@@ -30,13 +30,13 @@ document.addEventListener('DOMContentLoaded', () => {
       hero_btn_projects: 'Projekte ansehen',
       hero_btn_contact: 'Kontakt aufnehmen',
       hero_badge_exp_label: 'Erfahrung',
-      hero_badge_exp_val: '13+ Jahre Dev',
+      hero_badge_exp_val: '3,5 J. Produktteam',
       hero_badge_focus_label: 'Schwerpunkt',
       hero_badge_focus_val: '.NET, PHP & React',
       
       // Impact Metrics
-      metric_1_num: '13+',
-      metric_1_lbl: 'Jahre Web- & Software-Entwicklung (seit 2012)',
+      metric_1_num: '3,5 J.',
+      metric_1_lbl: 'Agiles Produktteam im Healthtech (Careanesth)',
       metric_2_num: '-22%',
       metric_2_lbl: 'SMS-Betriebskosten gesenkt (Careanesth)',
       metric_3_num: '6k+',
@@ -58,7 +58,7 @@ document.addEventListener('DOMContentLoaded', () => {
       sec_skills_desc: 'Moderne Tools, Frameworks und Paradigmen, die ich in der täglichen Entwicklung einsetze.',
 
       sec_edu_tag: 'Qualifikationen',
-      sec_edu_title: 'Ausbildung, Zertifikate & Sprachen',
+      sec_edu_title: 'Ausbildung & Sprachen',
       sec_edu_desc: 'Informatik-Grundlagen, stetige Weiterbildung und mehrsprachige Kommunikation.',
 
       sec_contact_tag: 'Kontakt',
@@ -100,7 +100,7 @@ document.addEventListener('DOMContentLoaded', () => {
       tech_stack_label: 'Tech-Stack:',
       exp_role_1: 'Software-Developer & Gründer (Freelance)',
       exp_company_1: 'Ascotech & Resumate.ch | Zürich',
-      exp_date_1: '05/2025 – Heute',
+      exp_date_1: '06/2025 – Heute',
       exp_b1_1: 'Entwicklung und Architekturplanung des eigenen Job-CRMs (Resumate.ch) mit Node.js, React und Supabase.',
       exp_b1_2: 'Umsetzung anspruchsvoller Kundenprojekte unter Nutzung von modernen Web-Technologien und PHP.',
 
@@ -145,10 +145,8 @@ document.addEventListener('DOMContentLoaded', () => {
       skills_globe_hint: 'Globus ziehen zum Drehen – oder mit der Maus über einen Skill unten fahren',
 
       // Education & Languages
-      edu_title_card: 'Ausbildung & Zertifikate',
+      edu_title_card: 'Ausbildung & Weiterbildung',
       lang_title_card: 'Sprachen & Sonstiges',
-      edu_cert_1: 'Certified Javascript Developer',
-      edu_cert_1_org: 'W3Schools (2021)',
       edu_efz: 'Lehre Informatiker EFZ (1. Lehrjahr)',
       edu_efz_org: 'gibb Berufsfachschule Bern (2013 – 2014)',
       edu_efz_note: 'Vorzeitiger Wechsel in die Selbstständigkeit als Webentwickler',
@@ -197,13 +195,13 @@ document.addEventListener('DOMContentLoaded', () => {
       hero_btn_projects: 'View Projects',
       hero_btn_contact: 'Get in Touch',
       hero_badge_exp_label: 'Experience',
-      hero_badge_exp_val: '13+ Years Dev',
+      hero_badge_exp_val: '3.5 Yrs Product Team',
       hero_badge_focus_label: 'Core Focus',
       hero_badge_focus_val: '.NET, PHP & React',
       
       // Impact Metrics
-      metric_1_num: '13+',
-      metric_1_lbl: 'Years Software & Web Engineering (Since 2012)',
+      metric_1_num: '3.5 Yrs',
+      metric_1_lbl: 'Agile Product Team in Healthtech (Careanesth)',
       metric_2_num: '-22%',
       metric_2_lbl: 'SMS Operating Costs Reduced (Careanesth)',
       metric_3_num: '6k+',
@@ -225,7 +223,7 @@ document.addEventListener('DOMContentLoaded', () => {
       sec_skills_desc: 'Modern programming languages, cloud frameworks, and methodologies used in my daily work.',
 
       sec_edu_tag: 'Qualifications',
-      sec_edu_title: 'Education, Certifications & Languages',
+      sec_edu_title: 'Education & Languages',
       sec_edu_desc: 'Computer science foundation, continuous specialization, and multilingual communication.',
 
       sec_contact_tag: 'Let’s Connect',
@@ -267,7 +265,7 @@ document.addEventListener('DOMContentLoaded', () => {
       tech_stack_label: 'Tech Stack:',
       exp_role_1: 'Software Developer & Founder (Freelance)',
       exp_company_1: 'Ascotech & Resumate.ch | Zurich',
-      exp_date_1: '05/2025 – Present',
+      exp_date_1: '06/2025 – Present',
       exp_b1_1: 'Architected and developed proprietary Job-CRM platform (Resumate.ch) with Node.js, React, and Supabase.',
       exp_b1_2: 'Delivered high-standard client software solutions leveraging modern web stacks and PHP.',
 
@@ -312,10 +310,8 @@ document.addEventListener('DOMContentLoaded', () => {
       skills_globe_hint: 'Drag the globe to spin it – or hover a skill below',
 
       // Education & Languages
-      edu_title_card: 'Education & Certifications',
+      edu_title_card: 'Education & Continuous Learning',
       lang_title_card: 'Languages & Personal',
-      edu_cert_1: 'Certified Javascript Developer',
-      edu_cert_1_org: 'W3Schools (2021)',
       edu_efz: 'Apprenticeship as IT Specialist EFZ (1st year)',
       edu_efz_org: 'gibb Berufsfachschule Bern (2013 – 2014)',
       edu_efz_note: 'Early move into self-employment as a web developer',
