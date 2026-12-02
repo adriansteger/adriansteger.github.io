@@ -25,7 +25,7 @@ document.addEventListener('DOMContentLoaded', () => {
       // Hero
       hero_status: 'Offen für Festanstellungen in Zürich & Remote',
       hero_greeting: 'Hallo, ich bin',
-      hero_role: 'Fullstack Software-Developer & Gründer',
+      hero_role: 'Full-Stack-Softwareentwickler',
       hero_bio: 'Vielseitiger Software-Entwickler mit Schwerpunkt auf modernen .NET-Technologien (C#, .NET Core, Azure Functions), PHP und Frontend-Frameworks (React, TypeScript). Nachgewiesene Erfolge in agiler Entwicklung, Systemarchitektur und Einführung moderner Workflows (Docker, KI).',
       hero_btn_projects: 'Projekte ansehen',
       hero_btn_contact: 'Kontakt aufnehmen',
@@ -100,8 +100,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
       // Experience Timeline
       tech_stack_label: 'Tech-Stack:',
-      exp_role_1: 'Software-Developer & Gründer (Freelance)',
-      exp_company_1: 'Ascotech & Resumate.ch | Zürich',
+      exp_role_1: 'Freiberufliche Webentwicklung & eigene Produktentwicklung',
+      exp_company_1: 'Ascotech.ch & Resumate.ch | Schlieren',
       exp_date_1: '06/2025 – Heute',
       exp_b1_1: 'Entwicklung und Architekturplanung des eigenen Job-CRMs (Resumate.ch) mit Node.js, React und Supabase.',
       exp_b1_2: 'Umsetzung anspruchsvoller Kundenprojekte unter Nutzung von modernen Web-Technologien und PHP.',
@@ -192,7 +192,7 @@ document.addEventListener('DOMContentLoaded', () => {
       // Hero
       hero_status: 'Open for Fullstack & .NET Roles in Zurich & Remote',
       hero_greeting: 'Hello, I am',
-      hero_role: 'Fullstack Software Developer & Founder',
+      hero_role: 'Full-Stack Software Developer',
       hero_bio: 'Versatile software engineer specializing in modern .NET technologies (C#, .NET Core, Azure Functions), PHP, and frontend frameworks (React, TypeScript). Proven track record in agile engineering, robust systems architecture, and modern workflows (Docker, AI tools).',
       hero_btn_projects: 'View Projects',
       hero_btn_contact: 'Get in Touch',
@@ -267,8 +267,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
       // Experience Timeline
       tech_stack_label: 'Tech Stack:',
-      exp_role_1: 'Software Developer & Founder (Freelance)',
-      exp_company_1: 'Ascotech & Resumate.ch | Zurich',
+      exp_role_1: 'Freelance Web Development & Product Engineering',
+      exp_company_1: 'Ascotech.ch & Resumate.ch | Schlieren',
       exp_date_1: '06/2025 – Present',
       exp_b1_1: 'Architected and developed proprietary Job-CRM platform (Resumate.ch) with Node.js, React, and Supabase.',
       exp_b1_2: 'Delivered high-standard client software solutions leveraging modern web stacks and PHP.',
