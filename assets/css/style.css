@@ -765,9 +765,10 @@ button:focus-visible {
 
 .project-img {
   width: 100%;
-  height: auto;
+  aspect-ratio: 16 / 10;
   max-height: 360px;
-  object-fit: contain;
+  object-fit: cover;
+  object-position: top left;
   border-radius: var(--radius-md);
   border: 1px solid var(--border-subtle);
   box-shadow: var(--shadow-md);
