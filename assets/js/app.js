@@ -90,6 +90,8 @@ document.addEventListener('DOMContentLoaded', () => {
       proj_ascotech_f2: 'Custom REST APIs und Schnittstellen-Integration mit WordPress / WooCommerce',
       proj_ascotech_f3: 'Eigenverantwortliche Leitung von Kundenprojekten und Koordination externer Freelancer',
 
+      proj_techtuning_cat: 'E-Commerce & Fahrzeug-Konfigurator',
+      proj_techtuning_btn: 'Website ansehen',
       proj_techtuning_title: 'Techtuning.ch – E-Commerce & Konfigurator',
       proj_techtuning_desc: 'E-Commerce Plattform mit spezialisiertem 4-Stufen-Fahrzeugfilter (Marke, Modell, Jahrgang, Treibstoff) und automatisiertem Datenbezug via Scraper.',
       
@@ -255,6 +257,8 @@ document.addEventListener('DOMContentLoaded', () => {
       proj_ascotech_f2: 'Custom REST APIs and backend integrations with WordPress / WooCommerce',
       proj_ascotech_f3: 'Managed end-to-end client deliverables and coordinated specialized external engineers',
 
+      proj_techtuning_cat: 'E-Commerce & Vehicle Configurator',
+      proj_techtuning_btn: 'Visit Website',
       proj_techtuning_title: 'Techtuning.ch – E-Commerce & Configurator',
       proj_techtuning_desc: 'E-Commerce store featuring a custom 4-tier automotive compatibility filter (Make, Model, Year, Fuel) and automated scraping pipelines.',
       
